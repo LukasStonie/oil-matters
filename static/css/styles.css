@@ -1,0 +1,99 @@
+body {
+    font-family: "Source Sans 3" !important;
+    background-color: #FCFCFC !important;
+    color: #333333;
+}
+
+html, body {
+    height: 100%; /* Make sure the body takes up the full height */
+}
+  
+body {
+    display: flex;
+    flex-direction: column; /* Stack content vertically */
+  }
+  
+.main-content {
+    flex: 1; /* This makes the main content area expand and push the footer down */
+}
+
+nav {
+    font-size: 20pt;
+    background-color: #FCFCFC !important;
+}
+nav.active {
+    font-weight: bold;
+}
+
+.bg-yellow {
+    background-color: #FAD807 !important;
+}
+
+.bg-orange {
+    background-color: #EFA123 !important;
+}
+
+.bg-red{
+    background-color: #DF6A46 !important;
+}
+
+.bg-off-white {
+    background-color: #FCFCFC !important;
+}
+/* Style for the image */
+.image-hover {
+    transition: transform 0.5s ease; /* Smooth transition */
+}
+
+/* Rotation on hover */
+.image-hover:hover {
+    transform: rotate(-10deg); /* Adjust angle for subtlety */
+}
+
+/* Container div */
+.underline-hover-div {
+    display: inline-block; /* Limits hover effect area to content */
+}
+
+/* h2 styling */
+.underline-hover-div h2 {
+    position: relative;
+    display: inline-block; /* Ensures underline only spans text width */
+}
+
+/* Add underline effect on h2 */
+.underline-hover-div h2::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px; /* Thickness of the underline */
+    background-color: #000; /* Color of the underline */
+    transition: width 0.3s ease;
+}
+
+/* Animate underline when hovering over the div */
+.underline-hover-div:hover h2::after {
+    width: 100%; /* Expands only across text */
+}
+
+.text-justify {
+    text-align: justify;
+}
+
+.max-width-600 {
+    max-width: 600px;
+    max-height: 600px;
+    margin: 0 auto; /* Center the element */
+}
+
+.border-dashed-gradient {
+    border-image-slice: 1;
+    border-top: 7px dashed;
+    border-image-source: linear-gradient(90deg, #FAD807, #EFA123, #DF6A46);
+}
+
+.min-h-400 {
+    min-height: 400px;
+}
